@@ -1,0 +1,23 @@
+
+/* Ensure no overflow on body */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;  /* Prevent horizontal scrolling */
+  overflow-y: hidden;  /* Prevent vertical scrolling, adjust this if you need scrolling */
+   background-color:"#0088cc"
+}
+
+
+
+
+
+
+
+
+
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
